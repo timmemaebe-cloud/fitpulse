@@ -1,0 +1,88 @@
+export const exercises = [
+  {
+    id: 1, name: "Push-ups", emoji: "💪", category: "Kracht", color: "#FF6B35",
+    duration: 45, baseReps: 12, description: "Borst, schouders & triceps",
+    variations: [
+      { name: "Klassieke Push-up", reps: "12x", desc: "Handen schouderbreedte uit elkaar", level: 1 },
+      { name: "Wide Push-up", reps: "10x", desc: "Handen breed voor meer borst", level: 2 },
+      { name: "Diamond Push-up", reps: "8x", desc: "Handen in diamantvorm, meer triceps", level: 3 },
+      { name: "Decline Push-up", reps: "10x", desc: "Voeten omhoog, upper chest focus", level: 3 },
+    ],
+    steps: ["Knieën op grond bij beginners", "Romp recht houden", "Borst tot 5cm van de grond", "Explosief omhoog duwen"],
+  },
+  {
+    id: 2, name: "Squats", emoji: "🦵", category: "Benen", color: "#4ECDC4",
+    duration: 50, baseReps: 15, description: "Quadriceps, hamstrings & billen",
+    variations: [
+      { name: "Bodyweight Squat", reps: "15x", desc: "Basis squat zonder gewicht", level: 1 },
+      { name: "Sumo Squat", reps: "12x", desc: "Brede stand, voeten naar buiten", level: 2 },
+      { name: "Jump Squat", reps: "10x", desc: "Explosief springen uit squat positie", level: 3 },
+      { name: "Pistol Squat", reps: "6x", desc: "Op één been, geavanceerde variatie", level: 4 },
+    ],
+    steps: ["Voeten schouderbreedte", "Knieën over de tenen", "Zak tot 90 graden", "Gewicht op de hielen"],
+  },
+  {
+    id: 3, name: "Plank", emoji: "🧘", category: "Core", color: "#A855F7",
+    duration: 60, baseReps: "60 sec", description: "Core, rug & stabiliteit",
+    variations: [
+      { name: "Forearm Plank", reps: "60 sec", desc: "Standaard plank op onderarmen", level: 1 },
+      { name: "High Plank", reps: "45 sec", desc: "Gestrekte armen, meer schouders", level: 2 },
+      { name: "Side Plank", reps: "30 sec/kant", desc: "Zijwaartse plank voor obliques", level: 2 },
+      { name: "Plank Taps", reps: "20x", desc: "Afwisselend schouder aanraken", level: 3 },
+    ],
+    steps: ["Ellebogen onder schouders", "Romp volledig recht", "Billen niet omhoog", "Adem rustig door"],
+  },
+  {
+    id: 4, name: "Burpees", emoji: "🔥", category: "Cardio", color: "#F59E0B",
+    duration: 40, baseReps: 10, description: "Full-body conditie",
+    variations: [
+      { name: "Half Burpee", reps: "10x", desc: "Zonder sprong, makkelijkere versie", level: 1 },
+      { name: "Klassieke Burpee", reps: "8x", desc: "Volledige beweging met sprong", level: 2 },
+      { name: "Push-up Burpee", reps: "6x", desc: "Met push-up in de beweging", level: 3 },
+      { name: "Tuck Jump Burpee", reps: "5x", desc: "Knieën omhoog in de sprong", level: 4 },
+    ],
+    steps: ["Start staand", "Handen op grond, spring naar plank", "Optioneel push-up", "Spring omhoog met armen boven"],
+  },
+  {
+    id: 5, name: "Lunges", emoji: "🏃", category: "Benen", color: "#10B981",
+    duration: 45, baseReps: "12x per been", description: "Billen, quads & balans",
+    variations: [
+      { name: "Statische Lunge", reps: "12x", desc: "Voorwaartse stap, terug naar start", level: 1 },
+      { name: "Reverse Lunge", reps: "12x", desc: "Stap achteruit, minder knie druk", level: 1 },
+      { name: "Walking Lunge", reps: "20 stappen", desc: "Lopende lunges vooruit", level: 2 },
+      { name: "Jump Lunge", reps: "10x", desc: "Wissel van been met sprong", level: 3 },
+    ],
+    steps: ["Rug recht houden", "Knie raakt bijna de grond", "Voorste knie boven de enkel", "Gewicht gelijkmatig verdelen"],
+  },
+  {
+    id: 6, name: "Mountain Climbers", emoji: "⛰️", category: "Cardio", color: "#EF4444",
+    duration: 35, baseReps: "30 sec", description: "Core & uithoudingsvermogen",
+    variations: [
+      { name: "Slow Mountain Climbers", reps: "20x", desc: "Rustig tempo voor beginners", level: 1 },
+      { name: "Fast Mountain Climbers", reps: "30 sec", desc: "Snel tempo, cardio boost", level: 2 },
+      { name: "Cross Mountain Climbers", reps: "20x", desc: "Elleboog naar tegenovergestelde knie", level: 3 },
+      { name: "Slider Mountain Climbers", reps: "20x", desc: "Met sliders voor meer glide", level: 3 },
+    ],
+    steps: ["Begin in plank positie", "Breng knie naar borst", "Wissel snel van been", "Heupen laag houden"],
+  },
+];
+
+export const dailyWorkouts = [
+  { day: "Ma", exercises: [1, 2, 3], focus: "Kracht + Core" },
+  { day: "Di", exercises: [4, 5, 6], focus: "Cardio + Benen" },
+  { day: "Wo", exercises: [1, 3, 5], focus: "Kracht + Balance" },
+  { day: "Do", exercises: [2, 4, 6], focus: "Full Body" },
+  { day: "Vr", exercises: [1, 2, 5], focus: "Lower + Upper" },
+  { day: "Za", exercises: [3, 4, 6], focus: "Actief herstel" },
+  { day: "Zo", exercises: [], focus: "Rust dag 😴" },
+];
+
+export const motivations = [
+  "Je bent sterker dan je denkt! 💪",
+  "Elke rep brengt je dichter bij je doel! 🎯",
+  "Vandaag is de beste dag om te beginnen! 🔥",
+  "Jij hebt dit! Geen excuses! ⚡",
+  "Pain is temporary, pride is forever! 🏆",
+  "Beweeg je lichaam, verander je leven! 🌟",
+  "Elke dag een beetje beter! 📈",
+];
